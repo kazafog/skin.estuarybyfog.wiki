@@ -13,5 +13,8 @@ I don't have much time to mess with it, so it will probably stay how it is.  Bu
 BTW
 
 I modified the settings.xml to allow the on/off buttons in the skin config settings, but I don't know how/where to put it so it is installed when installing from my zip file.  So...I have added it to the root directory in the "--SETTING FILE--" folder. This needs to be placed in the "userdata/addon_data/skin.estuary.byfog" folder.  I can't find any info on how to do this properly so any help would be great.
-![](https://imgur.com/a/Uhin99S)
+
+
+see pics here 
+(https://imgur.com/a/Uhin99S)
 
